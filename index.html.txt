@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eva Lopes | Síndica Profissional em Florianópolis</title>
+  <meta name="description" content="Síndica profissional com mais de 20 anos de experiência e mais de 50 condomínios atendidos na Grande Florianópolis. Organização, transparência e valorização patrimonial.">
+  
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18008762262"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-18008762262');
+
+    // Função para disparar a conversão do WhatsApp
+    function trackWhatsAppConversion() {
+      gtag('event', 'conversion', {
+        'send_to': 'AW-18008762262/oLZACIrpyIYcEJbPn4tD',
+        'value': 1.0,
+        'currency': 'BRL'
+      });
+    }
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind 4 is built-in, just use a CSS file with @import "tailwindcss"; -->
+  <link rel="stylesheet" href="src/styles.css">
+
+  <style>
+    :root {
+      --gold-primary: #D4AF37;
+      --gold-secondary: #F2D98B;
+      --navy-deep: #050C1A;
+      --navy-card: #0A1629;
+      --text-main: #F8FAFC;
+      --text-muted: #94A3B8;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--navy-deep);
+      color: var(--text-main);
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .font-display {
+      font-family: 'Space Grotesk', sans-serif;
+    }
+
+    .gold-gradient {
+      background: linear-gradient(135deg, #CFAF55 0%, #F2D98B 50%, #CFAF55 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .gold-bg {
+      background: linear-gradient(135deg, #CFAF55 0%, #F2D98B 100%);
+    }
+
+    .glass-card {
+      background: rgba(10, 22, 41, 0.7);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .glass-card:hover {
+      border-color: rgba(212, 175, 55, 0.3);
+      transform: translateY(-8px);
+      box-shadow: 0 20px 40px -20px rgba(0, 0, 0, 0.5);
+    }
+
+    /* Reveal Animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: var(--navy-deep);
+    }
+    ::-webkit-scrollbar-thumb {
+      background: var(--gold-primary);
+      border-radius: 10px;
+    }
+
+    /* Floating WhatsApp Pulse */
+    @keyframes pulse-green {
+      0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+      70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+    }
+    .whatsapp-pulse {
+      animation: pulse-green 2s infinite;
+    }
+  </style>
+</head>
+<body class="antialiased">
+
+  <!-- Navigation (Minimal) -->
+  <nav class="fixed top-0 left-0 w-full z-50 bg-navy-deep/80 backdrop-blur-md border-b border-white/5 py-4">
+    <div class="container mx-auto px-6 flex justify-between items-center">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 gold-bg rounded-lg flex items-center justify-center font-display font-bold text-navy-deep text-xl">E</div>
+        <span class="font-display font-bold text-xl tracking-tight">Eva Lopes</span>
+      </div>
+      <a href="https://wa.me/5548998144577" onclick="trackWhatsAppConversion()" class="hidden md:block text-sm font-medium hover:text-gold-primary transition-colors">Falar com Eva</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="relative min-h-screen flex items-center pt-20 overflow-hidden">
+    <!-- Background Glows -->
+    <div class="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-gold-primary/10 blur-[120px] rounded-full"></div>
+    <div class="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-gold-primary/5 blur-[120px] rounded-full"></div>
+
+    <div class="container mx-auto px-6 relative z-10">
+      <div class="max-w-4xl mx-auto text-center">
+        <div class="reveal inline-block px-4 py-1.5 rounded-full border border-gold-primary/30 bg-gold-primary/5 text-gold-primary text-xs font-bold tracking-widest uppercase mb-8">
+          Gestão Condominial de Alto Padrão
+        </div>
+        <h1 class="reveal text-5xl md:text-7xl lg:text-8xl font-bold leading-[1.1] mb-8">
+          Gestão profissional para condomínios que <span class="gold-gradient">valorizam o patrimônio</span>
+        </h1>
+        <p class="reveal text-lg md:text-xl text-text-muted max-w-2xl mx-auto mb-12 leading-relaxed">
+          Mais de 20 anos de experiência e mais de 50 condomínios atendidos na Grande Florianópolis. Organização, transparência e resultados reais.
+        </p>
+        <div class="reveal flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="https://wa.me/5548998144577?text=Olá%20Eva,%20vi%20seu%20site%20e%20gostaria%20de%20uma%20avaliação%20para%20meu%20condomínio." 
+             onclick="trackWhatsAppConversion()"
+             class="gold-bg text-navy-deep px-10 py-5 rounded-full font-bold text-lg hover:scale-105 transition-transform shadow-xl shadow-gold-primary/20">
+            Solicitar Avaliação Gratuita
+          </a>
+          <a href="#servicos" class="px-10 py-5 rounded-full border border-white/10 hover:bg-white/5 transition-colors font-medium text-lg">
+            Conhecer Serviços
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="py-20 border-y border-white/5 bg-navy-card/30">
+    <div class="container mx-auto px-6">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+        <div class="reveal">
+          <div class="text-4xl md:text-5xl font-bold gold-gradient mb-2">20+</div>
+          <div class="text-sm text-text-muted uppercase tracking-widest">Anos de Experiência</div>
+        </div>
+        <div class="reveal" style="transition-delay: 100ms;">
+          <div class="text-4xl md:text-5xl font-bold gold-gradient mb-2">50+</div>
+          <div class="text-sm text-text-muted uppercase tracking-widest">Condomínios Atendidos</div>
+        </div>
+        <div class="reveal" style="transition-delay: 200ms;">
+          <div class="text-4xl md:text-5xl font-bold gold-gradient mb-2">100%</div>
+          <div class="text-sm text-text-muted uppercase tracking-widest">Transparência</div>
+        </div>
+        <div class="reveal" style="transition-delay: 300ms;">
+          <div class="text-4xl md:text-5xl font-bold gold-gradient mb-2">24/7</div>
+          <div class="text-sm text-text-muted uppercase tracking-widest">Suporte Emergencial</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Problems Section -->
+  <section class="py-32 relative">
+    <div class="container mx-auto px-6">
+      <div class="max-w-3xl mb-20">
+        <h2 class="reveal text-4xl md:text-5xl font-bold mb-6">Seu condomínio sofre com <span class="text-red-400">estes problemas?</span></h2>
+        <p class="reveal text-text-muted text-lg">A falta de uma gestão técnica profissional pode desvalorizar seu imóvel e gerar conflitos desnecessários.</p>
+      </div>
+      
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="reveal glass-card p-8 rounded-3xl flex gap-6 items-start">
+          <div class="w-12 h-12 rounded-2xl bg-red-500/10 flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+          </div>
+          <div>
+            <h3 class="text-xl font-bold mb-2">Falta de Organização</h3>
+            <p class="text-text-muted">Documentação confusa, processos lentos e falta de clareza nas decisões administrativas.</p>
+          </div>
+        </div>
+        <div class="reveal glass-card p-8 rounded-3xl flex gap-6 items-start" style="transition-delay: 100ms;">
+          <div class="w-12 h-12 rounded-2xl bg-red-500/10 flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+          </div>
+          <div>
+            <h3 class="text-xl font-bold mb-2">Conflitos entre Moradores</h3>
+            <p class="text-text-muted">Dificuldade em mediar situações delicadas e aplicar o regimento interno com imparcialidade.</p>
+          </div>
+        </div>
+        <div class="reveal glass-card p-8 rounded-3xl flex gap-6 items-start" style="transition-delay: 200ms;">
+          <div class="w-12 h-12 rounded-2xl bg-red-500/10 flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+          </div>
+          <div>
+            <h3 class="text-xl font-bold mb-2">Insegurança Financeira</h3>
+            <p class="text-text-muted">Inadimplência alta, falta de prestação de contas clara e gastos sem planejamento.</p>
+          </div>
+        </div>
+        <div class="reveal glass-card p-8 rounded-3xl flex gap-6 items-start" style="transition-delay: 300ms;">
+          <div class="w-12 h-12 rounded-2xl bg-red-500/10 flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+          </div>
+          <div>
+            <h3 class="text-xl font-bold mb-2">Manutenção Precária</h3>
+            <p class="text-text-muted">Obras emergenciais constantes por falta de um plano de manutenção preventiva eficiente.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="servicos" class="py-32 bg-navy-card/20">
+    <div class="container mx-auto px-6">
+      <div class="text-center max-w-3xl mx-auto mb-20">
+        <h2 class="reveal text-4xl md:text-5xl font-bold mb-6">Soluções <span class="gold-gradient">Completas</span></h2>
+        <p class="reveal text-text-muted text-lg">Uma gestão 360º focada em valorização, economia e bem-estar coletivo.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Service 1 -->
+        <div class="reveal glass-card p-10 rounded-[2rem] relative overflow-hidden group">
+          <div class="absolute top-0 right-0 w-32 h-32 bg-gold-primary/5 rounded-full -mr-16 -mt-16 group-hover:scale-150 transition-transform duration-700"></div>
+          <div class="w-14 h-14 gold-bg rounded-2xl flex items-center justify-center mb-8 text-navy-deep">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+          </div>
+          <h3 class="text-2xl font-bold mb-4">Gestão Administrativa</h3>
+          <p class="text-text-muted leading-relaxed">Organização rigorosa de documentos, contratos e rotinas operacionais para um condomínio eficiente.</p>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="reveal glass-card p-10 rounded-[2rem] relative overflow-hidden group" style="transition-delay: 100ms;">
+          <div class="w-14 h-14 gold-bg rounded-2xl flex items-center justify-center mb-8 text-navy-deep">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+          </div>
+          <h3 class="text-2xl font-bold mb-4">Gestão Financeira</h3>
+          <p class="text-text-muted leading-relaxed">Controle absoluto de fluxo de caixa, redução de inadimplência e prestação de contas 100% transparente.</p>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="reveal glass-card p-10 rounded-[2rem] relative overflow-hidden group" style="transition-delay: 200ms;">
+          <div class="w-14 h-14 gold-bg rounded-2xl flex items-center justify-center mb-8 text-navy-deep">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+          </div>
+          <h3 class="text-2xl font-bold mb-4">Mediação de Conflitos</h3>
+          <p class="text-text-muted leading-relaxed">Atuação imparcial e técnica para resolver divergências entre moradores, garantindo a harmonia coletiva.</p>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="reveal glass-card p-10 rounded-[2rem] relative overflow-hidden group">
+          <div class="w-14 h-14 gold-bg rounded-2xl flex items-center justify-center mb-8 text-navy-deep">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+          </div>
+          <h3 class="text-2xl font-bold mb-4">Manutenção Preventiva</h3>
+          <p class="text-text-muted leading-relaxed">Planejamento de longo prazo para evitar obras emergenciais caras e manter o patrimônio sempre valorizado.</p>
+        </div>
+
+        <!-- Service 5 -->
+        <div class="reveal glass-card p-10 rounded-[2rem] relative overflow-hidden group" style="transition-delay: 100ms;">
+          <div class="w-14 h-14 gold-bg rounded-2xl flex items-center justify-center mb-8 text-navy-deep">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+          </div>
+          <h3 class="text-2xl font-bold mb-4">Gestão de Prestadores</h3>
+          <p class="text-text-muted leading-relaxed">Seleção rigorosa e acompanhamento técnico de fornecedores para garantir qualidade e preço justo.</p>
+        </div>
+
+        <!-- Service 6 -->
+        <div class="reveal glass-card p-10 rounded-[2rem] relative overflow-hidden group" style="transition-delay: 200ms;">
+          <div class="w-14 h-14 gold-bg rounded-2xl flex items-center justify-center mb-8 text-navy-deep">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2-2v14a2 2 0 002 2z"></path></svg>
+          </div>
+          <h3 class="text-2xl font-bold mb-4">Assembleias Profissionais</h3>
+          <p class="text-text-muted leading-relaxed">Condução técnica e objetiva de assembleias, garantindo que as decisões sejam tomadas com clareza jurídica.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Regions Section -->
+  <section class="py-32">
+    <div class="container mx-auto px-6">
+      <div class="reveal glass-card p-12 md:p-20 rounded-[3rem] relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-96 h-96 bg-gold-primary/5 blur-[100px] rounded-full -mr-48 -mt-48"></div>
+        
+        <div class="grid md:grid-cols-2 gap-16 items-center">
+          <div>
+            <h2 class="text-4xl md:text-5xl font-bold mb-8">Atendimento na <span class="gold-gradient">Grande Florianópolis</span></h2>
+            <p class="text-text-muted text-lg mb-10 leading-relaxed">
+              Presença constante e acompanhamento próximo nos principais municípios da região.
+            </p>
+            <div class="grid grid-cols-2 gap-4">
+              <div class="flex items-center gap-3 text-lg font-medium">
+                <div class="w-2 h-2 rounded-full gold-bg"></div> Florianópolis
+              </div>
+              <div class="flex items-center gap-3 text-lg font-medium">
+                <div class="w-2 h-2 rounded-full gold-bg"></div> Palhoça
+              </div>
+              <div class="flex items-center gap-3 text-lg font-medium">
+                <div class="w-2 h-2 rounded-full gold-bg"></div> São José
+              </div>
+              <div class="flex items-center gap-3 text-lg font-medium">
+                <div class="w-2 h-2 rounded-full gold-bg"></div> Biguaçu
+              </div>
+            </div>
+          </div>
+          <div class="relative">
+            <div class="aspect-square rounded-3xl bg-navy-deep border border-white/5 flex items-center justify-center overflow-hidden">
+              <!-- Placeholder for a map or local photo -->
+              <div class="text-center p-8">
+                <svg class="w-20 h-20 text-gold-primary/20 mx-auto mb-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"></path></svg>
+                <p class="text-gold-primary font-display font-bold text-xl">Foco Regional</p>
+                <p class="text-text-muted text-sm mt-2">Conhecimento profundo das demandas locais.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="py-32 bg-navy-card/10">
+    <div class="container mx-auto px-6 max-w-4xl">
+      <h2 class="reveal text-4xl font-bold text-center mb-16">Perguntas Frequentes</h2>
+      
+      <div class="space-y-4">
+        <div class="reveal glass-card rounded-2xl overflow-hidden">
+          <button class="faq-toggle w-full p-6 text-left flex justify-between items-center hover:bg-white/5 transition-colors">
+            <span class="font-bold text-lg">O que faz uma síndica profissional?</span>
+            <svg class="w-5 h-5 text-gold-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </button>
+          <div class="hidden p-6 pt-0 text-text-muted border-t border-white/5">
+            Diferente de um síndico morador, a síndica profissional atua com foco técnico, imparcialidade e conhecimento jurídico/administrativo profundo, garantindo que o condomínio seja gerido como uma empresa eficiente.
+          </div>
+        </div>
+
+        <div class="reveal glass-card rounded-2xl overflow-hidden" style="transition-delay: 100ms;">
+          <button class="faq-toggle w-full p-6 text-left flex justify-between items-center hover:bg-white/5 transition-colors">
+            <span class="font-bold text-lg">Como funciona o processo de contratação?</span>
+            <svg class="w-5 h-5 text-gold-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </button>
+          <div class="hidden p-6 pt-0 text-text-muted border-t border-white/5">
+            Iniciamos com uma conversa para entender as dores do condomínio, seguida de uma visita técnica e apresentação de proposta em assembleia para votação dos moradores.
+          </div>
+        </div>
+
+        <div class="reveal glass-card rounded-2xl overflow-hidden" style="transition-delay: 200ms;">
+          <button class="faq-toggle w-full p-6 text-left flex justify-between items-center hover:bg-white/5 transition-colors">
+            <span class="font-bold text-lg">Quais as vantagens para o condomínio?</span>
+            <svg class="w-5 h-5 text-gold-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </button>
+          <div class="hidden p-6 pt-0 text-text-muted border-t border-white/5">
+            Valorização do patrimônio, redução de custos operacionais, transparência total nas contas e fim dos conflitos pessoais entre vizinhos por questões administrativas.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="py-32 relative overflow-hidden">
+    <div class="absolute inset-0 gold-bg opacity-5"></div>
+    <div class="container mx-auto px-6 relative z-10 text-center">
+      <div class="max-w-3xl mx-auto">
+        <h2 class="reveal text-4xl md:text-6xl font-bold mb-8">Pronto para transformar a gestão do seu condomínio?</h2>
+        <p class="reveal text-xl text-text-muted mb-12">Agende uma conversa sem compromisso e descubra como 20 anos de experiência podem fazer a diferença.</p>
+        <a href="https://wa.me/5548998144577" class="reveal inline-block gold-bg text-navy-deep px-12 py-6 rounded-full font-bold text-xl hover:scale-105 transition-transform shadow-2xl shadow-gold-primary/30">
+          Falar com Eva Lopes agora
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-20 border-t border-white/5 bg-navy-deep">
+    <div class="container mx-auto px-6">
+      <div class="flex flex-col md:flex-row justify-between items-center gap-10">
+        <div class="flex items-center gap-3">
+          <div class="w-8 h-8 gold-bg rounded flex items-center justify-center font-display font-bold text-navy-deep">E</div>
+          <span class="font-display font-bold text-lg tracking-tight">Eva Lopes</span>
+        </div>
+        <div class="text-text-muted text-sm text-center md:text-right">
+          <p>© 2026 Eva Lopes Gestão Condominial. Todos os direitos reservados.</p>
+          <p class="mt-2">Grande Florianópolis • Palhoça • São José • Biguaçu</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating -->
+  <a href="https://wa.me/5548998144577" class="fixed bottom-8 right-8 z-[100] w-16 h-16 bg-[#25D366] rounded-full flex items-center justify-center text-white text-3xl shadow-2xl hover:scale-110 transition-transform whatsapp-pulse">
+    <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.72.937 3.672 1.433 5.661 1.433h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path></svg>
+  </a>
+
+  <!-- Scripts -->
+  <script src="src/script.js" defer></script>
+</body>
+</html>
